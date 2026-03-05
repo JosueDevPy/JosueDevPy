@@ -1,5 +1,5 @@
 # 👨‍💻 Erinaldo Josué
-EU me chamo Erinaldo Ferreira Josué, tenho 27 anos e sou natural da Paraiba. Atualmente estou cursando Análise e Desenvolvimento de Sistemas na UNIESP, focado em me tornar Desenvolvedor Backend.<br>Aqui no GitHub compartilho meus primeiros projetos, exercícios práticos e estudos, sempre com o objetivo de evoluir tecnicamente e construir um portfólio sólido para o mercado de trabalho.
+Eu me chamo Erinaldo Ferreira Josué, tenho 27 anos e sou natural da Paraiba. Atualmente estou cursando Análise e Desenvolvimento de Sistemas na UNIESP, focado em me tornar Desenvolvedor Backend.<br>Aqui no GitHub compartilho meus primeiros projetos, exercícios práticos e estudos, sempre com o objetivo de evoluir tecnicamente e construir um portfólio sólido para o mercado de trabalho.
 
 
 ## 🌐 Socials:
